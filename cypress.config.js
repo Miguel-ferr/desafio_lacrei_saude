@@ -6,14 +6,17 @@ const {
 const {
   createEsbuildPlugin,
 } = require("@badeball/cypress-cucumber-preprocessor/esbuild");
+const mochawesome = require("cypress-mochawesome-reporter/plugin");
+
 
 module.exports = defineConfig({
   reporter: "cypress-mochawesome-reporter",
   reporterOptions: {
     reportDir: "cypress/reports",
     overwrite: false,
-    html: false,
+    html: true,
     json: true,
+    quiet: true,
   },
 
   e2e: {
