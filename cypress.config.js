@@ -14,7 +14,7 @@ module.exports = defineConfig({
     charts: true,
     reportPageTitle: 'Relatório de Testes',
     embeddedScreenshots: true,
-    inlineAssets: true, // Isso ajuda a gerar um arquivo único e fácil de ler
+    inlineAssets: true, 
     saveAllAttempts: false,
   },
 
