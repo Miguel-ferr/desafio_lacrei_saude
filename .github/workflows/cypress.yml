@@ -12,10 +12,16 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Create reports folder
+        run: mkdir -p cypress/reports
+
       - name: Cypress run
         uses: cypress-io/github-action@v6
         with:
           browser: chrome
+          command: >
+            npx cypress run
+            --reporter cypress-mochawesome-reporter
         env:
           grepTags: "not @ignore"
 
@@ -23,5 +29,5 @@ jobs:
         uses: actions/upload-artifact@v4
         if: always()
         with:
-           name: cypress-report
-           path: cypress/reports/**
+          name: cypress-report
+          path: cypress/reports

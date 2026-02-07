@@ -21,10 +21,8 @@ module.exports = defineConfig({
     specPattern: "cypress/e2e/**/*.feature",
 
     async setupNodeEvents(on, config) {
-      // Mochawesome
       require("cypress-mochawesome-reporter/plugin")(on);
 
-      // Cucumber
       await addCucumberPreprocessorPlugin(on, config);
 
       on(
