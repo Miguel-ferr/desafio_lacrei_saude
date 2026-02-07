@@ -8,6 +8,13 @@ const {
 } = require("@badeball/cypress-cucumber-preprocessor/esbuild");
 
 module.exports = defineConfig({
+
+  reporter: "junit",
+  reporterOptions: {
+  mochaFile: "cypress/reports/junit-[hash].xml",
+  toConsole: false,
+  },
+
   e2e: {
     baseUrl: "https://paciente-staging.lacreisaude.com.br",
     specPattern: "cypress/e2e/**/*.feature",
