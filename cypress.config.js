@@ -8,23 +8,19 @@ const {
 } = require("@badeball/cypress-cucumber-preprocessor/esbuild");
 
 module.exports = defineConfig({
-  reporter: "cypress-mochawesome-reporter",
+    reporter: "junit",
   reporterOptions: {
-    reportDir: "cypress/reports",
-    overwrite: false,
-    html: false,
-    json: true,
+    mochaFile: "cypress/reports/junit-[hash].xml",
+    toConsole: true
   },
 
   e2e: {
     baseUrl: "https://paciente-staging.lacreisaude.com.br",
     specPattern: "cypress/e2e/**/*.feature",
+    supportFile: "cypress/support/e2e.js",
 
     async setupNodeEvents(on, config) {
-      // 🔹 Mochawesome
-      require("cypress-mochawesome-reporter/plugin")(on);
 
-      // 🔹 Cucumber
       await addCucumberPreprocessorPlugin(on, config);
 
       on(

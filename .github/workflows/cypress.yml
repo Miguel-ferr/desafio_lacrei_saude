@@ -24,9 +24,9 @@ jobs:
         env:
           grepTags: "not @ignore"
 
-      - name: Upload Report
+      - name: Upload Cypress report
         uses: actions/upload-artifact@v4
-        if: always()
         with:
-          name: cypress-report
-          path: cypress/reports/.jsons/*.json
+          name: cypress-junit-report
+          path: cypress/reports/*.xml
+
