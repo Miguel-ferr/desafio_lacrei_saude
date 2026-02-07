@@ -29,4 +29,4 @@ jobs:
         if: always()
         with:
           name: cypress-report
-          path: cypress/reports/*.json
+          path: cypress/reports/.jsons/*.json
