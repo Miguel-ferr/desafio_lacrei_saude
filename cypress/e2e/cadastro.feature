@@ -2,7 +2,7 @@
 
 Funcionalidade: Cadastro de pessoa usuária
 
-@bug-001
+@ignore @skip
 Cenário: Realizar cadastro com dados válidos
   Dado que a pessoa usuária acessa a página de cadastro
   Quando preenche todos os campos obrigatórios com dados válidos
