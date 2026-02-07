@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "test:ci": "cypress run --env grepTags='not @ignore'"
+    "test:ci": "cypress run --env grepTags='not @ignore'",
   },
   "keywords": [],
   "author": "",

@@ -11,10 +11,12 @@ module.exports = defineConfig({
 
   reporter: 'cypress-mochawesome-reporter',
   reporterOptions: {
+    reportDir: 'cypress/reports',
     charts: true,
     reportPageTitle: 'Relatório de Testes',
+    overwrite: false,
     embeddedScreenshots: true,
-    inlineAssets: true, 
+    inlineAssets: true,
     saveAllAttempts: false,
   },
 
@@ -22,6 +24,8 @@ module.exports = defineConfig({
 
     setupNodeEvents(on, config) {
       require('cypress-mochawesome-reporter/plugin')(on);
+      
+     // return config;
     },
 
     baseUrl: "https://paciente-staging.lacreisaude.com.br",
