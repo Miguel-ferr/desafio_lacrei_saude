@@ -9,13 +9,21 @@ const {
 
 module.exports = defineConfig({
 
-  reporter: "junit",
+  reporter: 'cypress-mochawesome-reporter',
   reporterOptions: {
-  mochaFile: "cypress/reports/junit-[hash].xml",
-  toConsole: false,
+    charts: true,
+    reportPageTitle: 'Relatório de Testes',
+    embeddedScreenshots: true,
+    inlineAssets: true, // Isso ajuda a gerar um arquivo único e fácil de ler
+    saveAllAttempts: false,
   },
 
   e2e: {
+
+    setupNodeEvents(on, config) {
+      require('cypress-mochawesome-reporter/plugin')(on);
+    },
+
     baseUrl: "https://paciente-staging.lacreisaude.com.br",
     specPattern: "cypress/e2e/**/*.feature",
 
