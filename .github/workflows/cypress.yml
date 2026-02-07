@@ -21,7 +21,6 @@ jobs:
           browser: chrome
           command: >
             npx cypress run
-            --reporter cypress-mochawesome-reporter
         env:
           grepTags: "not @ignore"
 

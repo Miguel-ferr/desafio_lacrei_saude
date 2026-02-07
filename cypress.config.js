@@ -6,17 +6,14 @@ const {
 const {
   createEsbuildPlugin,
 } = require("@badeball/cypress-cucumber-preprocessor/esbuild");
-const mochawesome = require("cypress-mochawesome-reporter/plugin");
-
 
 module.exports = defineConfig({
   reporter: "cypress-mochawesome-reporter",
   reporterOptions: {
     reportDir: "cypress/reports",
     overwrite: false,
-    html: true,
+    html: false,
     json: true,
-    quiet: true,
   },
 
   e2e: {
@@ -24,8 +21,10 @@ module.exports = defineConfig({
     specPattern: "cypress/e2e/**/*.feature",
 
     async setupNodeEvents(on, config) {
+      // 🔹 Mochawesome
       require("cypress-mochawesome-reporter/plugin")(on);
 
+      // 🔹 Cucumber
       await addCucumberPreprocessorPlugin(on, config);
 
       on(
