@@ -1,4 +1,4 @@
-# Execução dos Testes Manuais-Versão Mobile
+# Execução dos Testes Manuais
 
 Este documento registra a execução dos testes funcionais manuais realizados na plataforma Lacrei Saúde, com base nos casos de teste definidos em Gherkin, localizados em `casos-de-teste/`, atendendo aos critérios do desafio técnico.
 

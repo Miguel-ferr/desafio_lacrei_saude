@@ -1,4 +1,4 @@
-# Teste de Desempenho-Versão Mobile
+# Teste de Desempenho
 
 Este documento registra o planejamento e a execução dos testes de desempenho realizados na plataforma **Lacrei Saúde**, conforme escopo definido no desafio técnico de QA.
 

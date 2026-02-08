@@ -1,4 +1,4 @@
-# Teste de Responsividade-Versão Web
+# Teste de Responsividade
 
 Este documento registra o planejamento e a execução dos testes de responsividade realizados na plataforma **Lacrei Saúde**, conforme escopo definido no desafio técnico de QA.
 

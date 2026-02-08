@@ -28,7 +28,7 @@ Garantir a qualidade dos principais fluxos da plataforma Lacrei Saúde por meio 
 - Node.js (versão LTS)
 - Git
 - Navegador Google Chrome
-- Acesso à internet para o ambiente de *staging*
+- Acesso à internet
 
 ### 2.2 Instalação do Projeto
 
