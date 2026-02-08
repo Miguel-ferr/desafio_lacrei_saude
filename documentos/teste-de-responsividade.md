@@ -1,4 +1,4 @@
-# Teste de Responsividade — Versão Web
+# Teste de Responsividade-Versão Web
 
 Este documento registra o planejamento e a execução dos testes de responsividade realizados na plataforma **Lacrei Saúde**, conforme escopo definido no desafio técnico de QA.
 
@@ -16,7 +16,7 @@ Validar o comportamento responsivo da aplicação em diferentes resoluções, as
 
 ## Informações Gerais
 
-- **Projeto:** Lacrei Saúde — Desafio Técnico QA  
+- **Projeto:** Lacrei Saúde-Desafio Técnico QA  
 - **Ambiente:** Staging  
 - **Plataformas avaliadas:**  
   - Mobile (≤ 600px)  
@@ -73,7 +73,7 @@ Validar o comportamento responsivo da aplicação em diferentes resoluções, as
 
 | ID | Cenário Avaliado | Status | Evidências | Observações |
 |----|-----------------|--------|------------|-------------|
-| TR-05 | Responsividade em fluxos autenticados | **BLOQUEADO** | — | Dependente da criação de conta (BUG-001) |
+| TR-05 | Responsividade em fluxos autenticados | **BLOQUEADO** |-| Dependente da criação de conta (BUG-001) |
 
 ---
 

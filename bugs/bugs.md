@@ -91,7 +91,7 @@ Teste de responsividade: TR-05
 Crítica
 
 **Evidência**
-🐞 Issue #2 — BUG-002
+🐞 Issue #2-BUG-002
 
 As páginas públicas “Termos de Uso” e “Política de Privacidade” apresentam scroll horizontal quando acessadas em dispositivos móveis, o que não deveria ocorrer.
 

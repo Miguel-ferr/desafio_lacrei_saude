@@ -6,7 +6,7 @@ Este documento registra a execução dos testes de acessibilidade realizados na 
 
 ## Informações Gerais
 
-- **Projeto:** Lacrei Saúde — Desafio Técnico QA  
+- **Projeto:** Lacrei Saúde-Desafio Técnico QA  
 - **Ambiente:** Staging  
 - **Plataforma:** Web
 - **Ferramentas utilizadas:** Google Lighthouse, DevTools  
@@ -43,7 +43,7 @@ Este documento registra a execução dos testes de acessibilidade realizados na 
 | TA-01 | Navegação via teclado nas telas públicas | **EXECUTADO** | [Vídeo - Navegação via teclado](evidencias/TA-01-sucesso-navegacao-via-teclado.mp4) | Foco visível e navegação sequencial adequada |
 | TA-02 | Uso de leitor de tela (NVDA) nas telas públicas | **EXECUTADO** | [Video - Navegação com Leitor de tela NVDA](evidencias/TA-02-sucesso-leitor-nvda.mp4)<br>[Log gerado pelo NVDA](evidencias/TA-02-log-nvda.txt) | Elementos lidos corretamente |
 | TA-03 | Contraste de cores e legibilidade (Lighthouse) | **EXECUTADO** | [Registro do teste de acessibilidade no Lighthouse](evidencias/TA-03-acessibilidade-lighthouse-nota-96.html) | Nota de acessibilidade acima de 90 (**96/100**) |
-| TA-04 | Navegação acessível em fluxos autenticados | **BLOQUEADO** | — | Dependente do cadastro da pessoa usuária – BUG-001 (Erro ao finalizar cadastro) |
+| TA-04 | Navegação acessível em fluxos autenticados | **BLOQUEADO** |-| Dependente do cadastro da pessoa usuária – BUG-001 (Erro ao finalizar cadastro) |
 
 ---
 

@@ -1,4 +1,4 @@
-# Teste de Desempenho — Versão Mobile
+# Teste de Desempenho-Versão Mobile
 
 Este documento registra o planejamento e a execução dos testes de desempenho realizados na plataforma **Lacrei Saúde**, conforme escopo definido no desafio técnico de QA.
 
@@ -15,7 +15,7 @@ Definir um cenário de teste de desempenho para validar:
 
 ## Informações Gerais
 
-- **Projeto:** Lacrei Saúde — Desafio Técnico QA  
+- **Projeto:** Lacrei Saúde-Desafio Técnico QA  
 - **Ambiente:** Staging  
 - **Plataforma:** Web (Mobile ≤ 600px)  
 - **Navegador:** Google Chrome (DevTools – modo mobile)  
@@ -55,7 +55,7 @@ As seguintes operações foram consideradas críticas por envolverem regras de n
 
 ## Execução dos Testes
 
-### 1. TD-01 — Tempo de Resposta das Operações Críticas
+### 1. TD-01-Tempo de Resposta das Operações Críticas
 
 | ID | Operação Avaliada | Status | Evidências | Observações |
 |----|------------------|--------|------------|-------------|
@@ -65,7 +65,7 @@ As seguintes operações foram consideradas críticas por envolverem regras de n
 
 ---
 
-### 2. TD-02 — Estabilidade sob Carga
+### 2. TD-02-Estabilidade sob Carga
 
 | ID | Cenário | Status | Evidências | Observações |
 |----|--------|--------|------------|-------------|
