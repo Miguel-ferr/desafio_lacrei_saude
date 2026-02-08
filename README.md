@@ -50,13 +50,13 @@ Os testes manuais foram definidos utilizando Gherkin (BDD), com foco nos fluxos 
 
 A execução foi realizada diretamente no ambiente de staging, com registro de evidências e defeitos encontrados.
 
--Fluxos testados:
+Fluxos testados:
 
--Cadastro da pessoa usuária
--Pós-cadastro
--Busca de profissionais de saúde
--Edição de perfil
--Recuperação de senha
+- Cadastro da pessoa usuária
+- Pós-cadastro
+- Busca de profissionais de saúde
+- Edição de perfil
+- Recuperação de senha
 
 Casos de teste: `/casos-de-teste`
 
@@ -91,7 +91,7 @@ Os testes automatizados são executados automaticamente por meio do GitHub Actio
 Comportamento em caso de falha:
 
 - O pipeline é interrompido
-- O *merge* é bloqueado automaticamente
+- A aprovação do PR é bloqueada
 - Logs e relatórios ficam disponíveis para análise
 
 Cenários afetados podem ser:
@@ -161,7 +161,7 @@ Teste de responsividade: `/documentos/teste-de-responsividade.md`
 
 Registro de bugs: `/bugs/bugs.md`
 
-Evidências: `/evidencias`
+Evidências: `/documentos/evidencias`
 
 Essa organização garante rastreabilidade entre testes, evidências e defeitos encontrados.
 
@@ -186,7 +186,8 @@ Os defeitos identificados durante a execução dos testes foram documentados nas
 - Descrição objetiva do problema
 - Passos detalhados para reprodução
 - Classificação de impacto e severidade
-- Evidências (prints e/ou vídeos)
+- Evidências
+- Vinculação com os casos de teste afetados
 
 Resumo dos bugs encontrados: `/bugs/bugs.md`
 

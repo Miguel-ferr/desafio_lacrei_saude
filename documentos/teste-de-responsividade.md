@@ -100,3 +100,5 @@ Validar o comportamento responsivo da aplicação em diferentes resoluções, as
 Os testes de responsividade foram executados com sucesso em **telas públicas**, tanto em Mobile quanto em Desktop, validando layout, funcionalidade e usabilidade conforme esperado.
 
 A validação de fluxos autenticados não pôde ser realizada devido a um defeito crítico previamente identificado no fluxo de cadastro, mantendo o cenário bloqueado para fins de rastreabilidade e transparência.
+
+---

@@ -66,3 +66,5 @@ O cenário TA-04 não pôde ser executado devido ao **BUG-001**, que impede a cr
 Os testes de acessibilidade foram executados prioritariamente em **fluxos públicos**, permitindo a validação de navegação via teclado, leitura por leitor de tela e contraste de cores.
 
 Os fluxos que exigem autenticação não puderam ser avaliados devido a um defeito crítico previamente identificado no fluxo de cadastro, mantendo os cenários bloqueados para fins de rastreabilidade.
+
+---

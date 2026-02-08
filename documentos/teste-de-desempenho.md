@@ -95,3 +95,5 @@ Nenhum resultado foi inferido sem execução válida.
 Os testes de desempenho foram planejados conforme solicitado no desafio técnico, porém sua execução completa foi impedida por um defeito crítico no fluxo de cadastro.
 
 Os cenários foram mantidos para fins de rastreabilidade, evidenciando o impacto direto do defeito sobre métricas de desempenho e estabilidade do sistema.
+
+---
