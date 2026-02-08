@@ -58,8 +58,9 @@ A execução foi realizada diretamente no ambiente de staging, com registro de e
 -Edição de perfil
 -Recuperação de senha
 
-Casos de teste: `/casos-de-teste
-Registro de execução: `/documentos/execucao-de-testes.md
+Casos de teste: `/casos-de-teste`
+
+Registro de execução: `/documentos/execucao-de-testes.md`
 
 ### 3.2 Testes Automatizados
 
@@ -76,8 +77,11 @@ npx cypress run
 ```
 
 Estrutura da automação:
+
 Cenários BDD: `/cypress/e2e`
+
 Step definitions: `/cypress/support/step_definitions`
+
 Configuração do Cypress: `/cypress.config.js`
 
 ### 3.3 Execução via CI/CD
@@ -146,11 +150,17 @@ Registro de execução: `/documentos/teste-de-responsividade.md`
 A documentação do projeto está organizada da seguinte forma:
 
 Casos de teste (Gherkin): `/casos-de-teste`
+
 Execução dos testes: `/documentos/execucao-de-testes.md`
+
 Teste de desempenho: `/documentos/teste-de-desempenho.md`
+
 Teste de acessibilidade: `/documentos/teste-de-acessibilidade.md`
+
 Teste de responsividade: `/documentos/teste-de-responsividade.md`
+
 Registro de bugs: `/bugs/bugs.md`
+
 Evidências: `/evidencias`
 
 Essa organização garante rastreabilidade entre testes, evidências e defeitos encontrados.
